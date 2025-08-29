@@ -1,0 +1,15 @@
+.ad-video {
+      width: 450px;   /* Kích thước quảng cáo */
+      height: 300px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .ad-video video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: pointer;
+    }
